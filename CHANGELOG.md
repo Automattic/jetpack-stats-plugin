@@ -190,6 +190,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Retry loading the site settings after a failed load, so the Homepage link in Posts & Pages and the Settings page can recover without reloading the page.
 - Premium Analytics: Shorten the breadcrumb trail and hide the Customizing badge on phones, instead of letting them cover the header buttons.
 - Premium Analytics: Show metric cards as a list when the card is too narrow for every metric to fit side by side, instead of cutting off the figures.
+- Premium Analytics: Stop a hidden legend item, such as the previous period, from showing through chart tooltips.
 - Premium Analytics: Stop a long post title from widening the page on desktop, so the header buttons stay in view.
 - Premium Analytics: Stop long row names in cards such as Top UTM from running under the views count on hover.
 - Premium Analytics: Stop screen readers from announcing widget content as dimmed outside edit mode.
