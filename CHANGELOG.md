@@ -81,6 +81,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Draw the text inside dashboard widgets at 14px, as classic Stats did, with headline figures in bold, so lists and figures are easier to read.
 - Premium Analytics: Drop the "N more" count below the Latest subscribers list.
 - Premium Analytics: Hide the Subscribers tab in Stats v2, since its Newsletter feature needs the Jetpack plugin.
+- Premium Analytics: Hide the WooCommerce tab on WooCommerce versions older than 7.5, which do not store the order dates the tab needs.
 - Premium Analytics: Load Stats v2 sooner when it is opened from the admin menu.
 - Premium Analytics: Load the All-time stats and Most popular day widgets faster by skipping the share counts they never show.
 - Premium Analytics: Move the Stats v2 settings from a dashboard tab to their own page, reached from the page options menu.
