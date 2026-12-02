@@ -210,6 +210,8 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Stop the pinned report header from jumping when a trackpad scroll overshoots the end of a report.
 - Premium Analytics: Use the locale's default date format when the site's Date Format setting lacks a day, month or year, so chart labels and the date selector stay unambiguous.
 - Premium Analytics: Wrap long titles in the report tables so the other columns stay in view on narrow screens.
+- Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
+- Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - Safe Mode: Show the WordPress.com address correctly instead of reversed after Safe Mode checks the connection again.
 - Safe Mode: Stop showing the Safe Mode screen to non-admins once an admin has chosen to stay in Safe Mode.
 - Show the upgrade page prices in your local currency when your WordPress.com account is not connected to the site.
