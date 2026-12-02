@@ -52,6 +52,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: When disconnecting the site from the Connectors card, list the plugins that will stop working and link to help.
 - Dashboard: Switch between My Jetpack and the Stats dashboard without a page load.
 - Explain in the Visitor consent settings that views may drop once Stats follows visitor consent.
+- Hide the WooCommerce tab on self-hosted stores.
 - Leave a bar chart column empty when its value is zero, instead of drawing a thin bar that looks like a small count.
 - Load the Stats page faster.
 - Make view counts easier to compare across the heatmaps, so quiet periods can be told apart instead of sharing one pale shade, and mark months the data does not yet fill.
