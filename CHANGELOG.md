@@ -155,6 +155,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix the Security and Growth filters on the Features tab showing no features.
 - My Jetpack: Hide other plugins' notices while the setup screen is open, and stop the full-screen layout breaking when another plugin adds an admin body class first.
 - My Jetpack: Keep the Help tab's cards inside their column on narrow screens.
+- My Jetpack: Line up the last feature row's name with its values on upgrade pages.
 - My Jetpack: Make the connection screen's Connect button and footer links reachable on shorter screens.
 - My Jetpack: Open pricing tooltips with the keyboard and dismiss them with Escape.
 - My Jetpack: Point users who cannot connect the site at an administrator, instead of an onboarding screen they cannot complete.
