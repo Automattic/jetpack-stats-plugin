@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Add catalog-controlled Pro offers and preserve existing plan management.
 - My Jetpack: Recognize Jetpack Pro subscriptions and licenses.
 - Premium Analytics: Add a bar chart of views by device over time to the Devices widget, with the previous period's total beside each bar. Stacked bar tooltips, such as Requests by source, now end with a Total row. Chart tooltips in narrow cards now shorten their dates and stay inside the card instead of adding a scrollbar.
+- Premium Analytics: Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
 - Premium Analytics: Add a Last 3 years period to the date menu, charted by years, so traffic can be compared year by year without picking a custom range.
 - Premium Analytics: Add an Arrange tabs option to the Stats v2 page options menu, to reorder the tabs and choose the one that opens first.
 - Premium Analytics: Add an Items sold widget to the WooCommerce analytics dashboard.
