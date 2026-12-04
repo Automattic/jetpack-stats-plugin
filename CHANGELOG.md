@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Security
+- Stats: Hide subscriber email addresses from users who can view Stats but are not admins, and commenter email addresses from those who also cannot moderate comments.
 - Stats: Limit subscriber data to subscriber counts, so users who can view Stats cannot read the subscriber list.
 
 ### Added
