@@ -227,6 +227,7 @@ This is an alpha version! The changes listed here are not final.
 - Safe Mode: Stop showing the Safe Mode screen to non-admins once an admin has chosen to stay in Safe Mode.
 - Show the upgrade page prices in your local currency when your WordPress.com account is not connected to the site.
 - Show view counts in the Pages list, and any list with more than 100 posts, instead of leaving them blank.
+- Stats: Link the Posts report's homepage row for readers who are not administrators.
 - Stats: Open Stats v2 from old Stats links and stop offering to switch back to classic Stats once the classic Stats page is retired.
 - Stats card: Announce the chart correctly to screen readers.
 - Stats v2: Leave the plan usage card out of the Settings tab when the plan has no view limit, instead of saying usage isn't available.
