@@ -180,6 +180,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Stop showing an empty account avatar on the Overview connection card when nothing in use needs a user connection.
 - My Jetpack: stretch the tab content background to the full height of the page.
 - Name each pie chart segment, so a screen reader reads the breakdown instead of an empty chart.
+- Only load one post's email stats for a user who can open that post on the site.
 - Only load one post's or video's stats for a user who can open that post on the site.
 - Only show a post's details, and comments on a password-protected post, to users who can open them on the site.
 - On sites running the WP Consent API, count AMP views only after the visitor allows statistics in an AMP consent banner. AMP pages without one, AMP pages not rendered by the AMP plugin, and Web Stories are no longer counted there.
