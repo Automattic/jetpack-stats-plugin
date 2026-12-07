@@ -84,6 +84,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show the WordPress.com connection screen made for your site's plugins when you connect your account from the Features tab.
 - My Jetpack: Stop asking to connect a WordPress.com account when nothing in use needs one.
 - My Jetpack: Turn a module on once Install Jetpack or Activate Jetpack on its card finishes setup.
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Premium Analytics: Draw the text inside dashboard widgets at 14px, as classic Stats did, with headline figures in bold, so lists and figures are easier to read.
 - Premium Analytics: Drop the "N more" count below the Latest subscribers list.
 - Premium Analytics: Explain the mark beside a post published in the selected period in a Top pages tooltip.
