@@ -194,6 +194,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Improve page transitions between reports and detail views.
 - Premium Analytics: Keep a video's Retention rate chart inside its plot when retention is above 100%.
 - Premium Analytics: Keep Stats under My Home in the admin menu on WordPress.com, where it had dropped below Hosting and Upgrades.
+- Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 - Premium Analytics: Keep the days, the Locations tab and the video an old Stats link names when it opens the dashboard.
 - Premium Analytics: Keep the Download CSV action in place while a widget refreshes its data, so the Traffic summary chart no longer jumps when returning to the tab.
 - Premium Analytics: Keep the Download CSV button on report pages while the report refreshes, so it no longer blinks or drops keyboard focus.
