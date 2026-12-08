@@ -190,6 +190,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
 - Premium Analytics: Fix short figures such as 9.5 lakh showing as 9 lakh in Hindi and other locales with their own units.
 - Premium Analytics: Fix the date arrows landing on a partial day, week or month after clicking today's chart bar.
+- Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Improve page transitions between reports and detail views.
 - Premium Analytics: Keep a video's Retention rate chart inside its plot when retention is above 100%.
