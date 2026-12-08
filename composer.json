@@ -14,7 +14,7 @@
 		"automattic/jetpack-stats": "^0.27.0",
 		"automattic/jetpack-stats-admin": "^0.41.2",
 		"automattic/jetpack-status": "^7.1.2",
-		"automattic/jetpack-sync": "^5.7.3",
+		"automattic/jetpack-sync": "^5.8.0-alpha",
 		"automattic/jetpack-woocommerce-stats": "^0.7.1-alpha"
 	},
 	"require-dev": {
