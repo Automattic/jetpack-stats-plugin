@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.1.0-alpha] - unreleased
+## [2.0.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
@@ -56,6 +56,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: When disconnecting the site from the Connectors card, list the plugins that will stop working and link to help.
 - Dashboard: Switch between My Jetpack and the Stats dashboard without a page load.
 - Explain in the Visitor consent settings that views may drop once Stats follows visitor consent.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - Hide the WooCommerce tab on self-hosted stores.
 - Leave a bar chart column empty when its value is zero, instead of drawing a thin bar that looks like a small count.
 - Load the Stats page faster.
@@ -248,4 +249,4 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial release of Jetpack Stats as a standalone plugin.
 
-[1.1.0-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/1.0.0...1.1.0-alpha
+[2.0.0-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/1.0.0...2.0.0-alpha
