@@ -186,6 +186,7 @@ This is an alpha version! The changes listed here are not final.
 - Only show a post's details, and comments on a password-protected post, to users who can open them on the site.
 - On sites running the WP Consent API, count AMP views only after the visitor allows statistics in an AMP consent banner. AMP pages without one, AMP pages not rendered by the AMP plugin, and Web Stories are no longer counted there.
 - Premium Analytics: Draw the legend labels and values in breakdown charts such as Devices, and the links in a video's Used on posts & pages card, at the same 14px size as the rest of the widget text.
+- Premium Analytics: Fix a chart crash when its data changes while a tooltip is open.
 - Premium Analytics: Fix Jetpack icon alignment and spacing in page headers.
 - Premium Analytics: Fix refunds in the WooCommerce reports going out of date after their order changes, and fix missing fulfillment statuses on WooCommerce 10.7 and later.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
