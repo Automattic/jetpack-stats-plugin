@@ -5,11 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.0.1-alpha] - unreleased
+## [2.1.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 
 ## [2.0.0] - 2026-12-10
@@ -41,5 +42,5 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial release of Jetpack Stats as a standalone plugin.
 
-[2.0.1-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.0.0...2.0.1-alpha
+[2.1.0-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.0.0...2.1.0-alpha
 [2.0.0]: https://github.com/Automattic/jetpack-stats-plugin/compare/1.0.0...2.0.0
