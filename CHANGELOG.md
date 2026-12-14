@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
+- Leave pages the user cannot open out of the pages a video was played on.
 
 ## [2.0.0] - 2026-12-10
 ### Security
