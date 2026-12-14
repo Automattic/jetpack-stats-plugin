@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 
+### Fixed
+- Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
+
 ## [2.0.0] - 2026-12-10
 ### Security
 - Hide subscriber email addresses from users who can view Stats but are not administrators, and commenter email addresses from those who cannot moderate comments. [#55559]
