@@ -283,7 +283,7 @@
         'automattic/jetpack-stats-admin' => array(
             'pretty_version' => '0.43.0-alpha.1797305001',
             'version' => '0.43.0.0-alpha1797305001',
-            'reference' => '93e024604c40aebc5bfa5904f1c895bae5ff7e2c',
+            'reference' => '4587ac6b8ca11d029514dc3001335fa0c5c8e52f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-stats-admin',
             'aliases' => array(),
