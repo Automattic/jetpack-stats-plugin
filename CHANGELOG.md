@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - Leave pages the user cannot open out of the pages a video was played on.
 - My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
 - My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
+- My Jetpack: Show a banner about turning features on when no feature has an Overview card yet, for example to users who cannot view Stats. Show an error with a Reload button when features can't be loaded.
 - Premium Analytics: Open the report of a page from its Stats links, as the dashboard does.
 - Premium Analytics: Use DataViews' native title ellipsis and hide dual-CSS row fade gutters.
 
