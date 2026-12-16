@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Admin bar: Show a 7-day views chart, with views and visitors on hover, instead of the 48-hour chart.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 
 ### Fixed
