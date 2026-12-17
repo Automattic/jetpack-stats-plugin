@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 
 ### Fixed
+- Connection: Improve the security of requests to WordPress.com.
 - Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
 - Leave pages the user cannot open out of the pages a video was played on.
 - My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
