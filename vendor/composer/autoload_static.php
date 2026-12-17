@@ -388,6 +388,7 @@ class ComposerStaticInit29f459d83ca5f0666183989c5a327600_jetpack_statsⓥ2_1_0_a
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Handler' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-handler.php',
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Provider' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-provider.php',
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Readiness' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-readiness.php',
+        'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Refusal' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-refusal.php',
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Registry' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-registry.php',
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Request' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-request.php',
         'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Support' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-support.php',
