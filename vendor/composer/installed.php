@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.18.1',
-            'version' => '0.18.1.0',
-            'reference' => '360cda3ee1e1e18e10b77943a42e4996c018671b',
+            'pretty_version' => '0.18.2-alpha.1797500054',
+            'version' => '0.18.2.0-alpha1797500054',
+            'reference' => '901ea97844c229f2469e7bff670dbd6cd1c9ef2c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'automattic/jetpack-connection' => array(
             'pretty_version' => '9.22.0',
             'version' => '9.22.0.0',
-            'reference' => '59c9a8b82ca9caa8d72ad67805ec4ff837ed2aed',
+            'reference' => '99554d6339b8f28f47a6b96a56e8c071cf24f4a5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -193,7 +193,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.23.5-alpha.1797447852',
             'version' => '6.23.5.0-alpha1797447852',
-            'reference' => '6b015bf919956c301953e62b67f4663eef10316b',
+            'reference' => 'f8c065c47c104fc352a82e1cda8cbfe31b6c4e6c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -229,7 +229,7 @@
         'automattic/jetpack-premium-analytics' => array(
             'pretty_version' => '0.22.0',
             'version' => '0.22.0.0',
-            'reference' => '3519c2d5b3ecd599dd2c1fe2c3cbb091f3e77e08',
+            'reference' => 'd52fc6b0a49c3ffdf2f1792b0ee07c795396928d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-premium-analytics',
             'aliases' => array(),
@@ -283,7 +283,7 @@
         'automattic/jetpack-stats-admin' => array(
             'pretty_version' => '0.43.0',
             'version' => '0.43.0.0',
-            'reference' => '8586eaf2609b266721420a013b8efe24bfe9744e',
+            'reference' => 'd498a8548ecf977b5d425e14159e47c2241842e6',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-stats-admin',
             'aliases' => array(),
