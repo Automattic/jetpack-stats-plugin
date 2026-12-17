@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Limit Stats abilities for AI agents to the last 30 days on sites without full Stats history.
 - My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
+- Premium Analytics: Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
 
 ### Fixed
 - Connection: Improve the security of requests to WordPress.com.
