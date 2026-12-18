@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 
+### Fixed
+- Premium Analytics: Line the leaderboard column headings up with their figures.
+
 ## [2.1.0] - 2026-12-18
 ### Changed
 - Admin bar: Show a 7-day views chart, with views and visitors on hover, instead of the 48-hour chart. [#56017]
