@@ -5,32 +5,33 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.0-alpha] - unreleased
+## [2.1.1-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
-
-### Changed
-- Admin bar: Show a 7-day views chart, with views and visitors on hover, instead of the 48-hour chart.
-- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
-- Connection: Let any connected administrator transfer connection ownership, not only the current owner.
-- Limit Stats abilities for AI agents to the last 30 days on sites without full Stats history.
-- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
-- Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
-- Premium Analytics: Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
 
 ### Removed
 - Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 
+## [2.1.0] - 2026-12-18
+### Changed
+- Admin bar: Show a 7-day views chart, with views and visitors on hover, instead of the 48-hour chart. [#56017]
+- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus. [#55594]
+- Connection: Let any connected administrator transfer connection ownership, not only the current owner. [#55900]
+- Limit Stats abilities for AI agents to the last 30 days on sites without full Stats history. [#56143]
+- My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available. [#56157]
+- Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide. [#56063]
+- Premium Analytics: Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches. [#56292]
+
 ### Fixed
-- Connection: Improve the security of requests to WordPress.com.
-- Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
-- Leave pages the user cannot open out of the pages a video was played on.
-- My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
-- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors.
-- My Jetpack: Show a banner about turning features on when no feature has an Overview card yet, for example to users who cannot view Stats. Show an error with a Reload button when features can't be loaded.
-- My Jetpack: Show consistent discount percentages and billing periods when comparing upgrade offers.
-- Premium Analytics: Open the report of a page from its Stats links, as the dashboard does.
-- Premium Analytics: Use DataViews' native title ellipsis and hide dual-CSS row fade gutters.
+- Connection: Improve the security of requests to WordPress.com. [#56328]
+- Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered. [#55924]
+- Leave pages the user cannot open out of the pages a video was played on. [#55985]
+- My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users. [#56223]
+- My Jetpack: Keep the "Popular upgrade" label white when other styles change paragraph colors. [#56154]
+- My Jetpack: Show a banner about turning features on when no feature has an Overview card yet, for example to users who cannot view Stats. Show an error with a Reload button when features can't be loaded. [#56182]
+- My Jetpack: Show consistent discount percentages and billing periods when comparing upgrade offers. [#56253]
+- Premium Analytics: Open the report of a page from its Stats links, as the dashboard does. [#55899]
+- Premium Analytics: Use DataViews' native title ellipsis and hide dual-CSS row fade gutters. [#56162]
 
 ## [2.0.0] - 2026-12-10
 ### Security
@@ -61,5 +62,6 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial release of Jetpack Stats as a standalone plugin.
 
-[2.1.0-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.0.0...2.1.0-alpha
+[2.1.1-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.1.0...2.1.1-alpha
+[2.1.0]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/Automattic/jetpack-stats-plugin/compare/1.0.0...2.0.0
