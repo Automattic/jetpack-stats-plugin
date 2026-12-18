@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.1-alpha] - unreleased
+## [2.2.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 
 ### Removed
 - Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
@@ -62,6 +65,6 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial release of Jetpack Stats as a standalone plugin.
 
-[2.1.1-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.1.0...2.1.1-alpha
+[2.2.0-alpha]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.1.0...2.2.0-alpha
 [2.1.0]: https://github.com/Automattic/jetpack-stats-plugin/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/Automattic/jetpack-stats-plugin/compare/1.0.0...2.0.0
