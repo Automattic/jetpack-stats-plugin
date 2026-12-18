@@ -18,6 +18,9 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 - Premium Analytics: Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
 
+### Removed
+- Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
+
 ### Fixed
 - Connection: Improve the security of requests to WordPress.com.
 - Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
