@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Premium Analytics: Line the leaderboard column headings up with their figures.
+- Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 
 ## [2.1.0] - 2026-12-18
