@@ -7,15 +7,15 @@ $baseDir   = dirname($vendorDir);
 
 return array(
 	'3773ef3f09c37da5478d578e32b03a4b' => array(
-		'version' => '5.0.27.0',
+		'version' => '5.0.28.0-alpha1797906895',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-assets/actions.php'
 	),
 	'7372b7fb88a9723cf5b76d456eb0b738' => array(
-		'version' => '9.24.0.0',
+		'version' => '9.24.1.0-alpha1797906895',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/actions.php'
 	),
 	'8dadc7d1fad607338155477657d4d3eb' => array(
-		'version' => '0.2.4.0',
+		'version' => '0.2.5.0-alpha1797906895',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-announcements/actions.php'
 	),
 	'ca361fc6e355bd746da7c3488077d38a' => array(
@@ -23,7 +23,7 @@ return array(
 		'path'    => $vendorDir . '/automattic/tracks-shared-utils/php/src/functions.php'
 	),
 	'483ab369492aebf2550e8341e3d031c8' => array(
-		'version' => '4.1.3.0',
+		'version' => '4.1.4.0-alpha1797906895',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-licensing/actions.php'
 	),
 );
