@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 
 ### Fixed
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Premium Analytics: Line the leaderboard column headings up with their figures.
 - Premium Analytics: Show a funnel-shaped loading state in the store conversion rate widgets, so they no longer change shape when the data arrives.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
