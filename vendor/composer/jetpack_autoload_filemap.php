@@ -15,7 +15,7 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/actions.php'
 	),
 	'8dadc7d1fad607338155477657d4d3eb' => array(
-		'version' => '0.2.6.0-alpha1798473350',
+		'version' => '0.2.6.0-alpha1798473457',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-announcements/actions.php'
 	),
 	'ca361fc6e355bd746da7c3488077d38a' => array(
