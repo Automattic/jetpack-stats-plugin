@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
+- Premium Analytics: Show the Payment status widget as unavailable on a store that reports only from its own data, since only WordPress.com reports paid and unpaid sales, and show the connect message instead of an error on a store not connected to WordPress.com.
 - Settings: Describe the admin bar chart setting as daily views for the last 7 days.
 
 ### Removed
