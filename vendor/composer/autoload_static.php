@@ -12,6 +12,7 @@ class ComposerStaticInit29f459d83ca5f0666183989c5a327600_jetpack_statsⓥ2_2_0_a
         '8dadc7d1fad607338155477657d4d3eb' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-announcements/actions.php',
         'ca361fc6e355bd746da7c3488077d38a' => __DIR__ . '/..' . '/automattic/tracks-shared-utils/php/src/functions.php',
         '483ab369492aebf2550e8341e3d031c8' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-licensing/actions.php',
+        '22a64d4d104753c8c46bdef1a1ec4c4a' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/actions.php',
     );
 
     public static $prefixLengthsPsr4 = array (
@@ -403,7 +404,10 @@ class ComposerStaticInit29f459d83ca5f0666183989c5a327600_jetpack_statsⓥ2_2_0_a
         'Automattic\\Woocommerce_Analytics' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-woocommerce-analytics.php',
         'Automattic\\Woocommerce_Analytics\\Consent_Manager' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-consent-manager.php',
         'Automattic\\Woocommerce_Analytics\\Features' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-features.php',
+        'Automattic\\Woocommerce_Analytics\\Found_From' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-found-from.php',
         'Automattic\\Woocommerce_Analytics\\My_Account' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-my-account.php',
+        'Automattic\\Woocommerce_Analytics\\Order_Reference' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-order-reference.php',
+        'Automattic\\Woocommerce_Analytics\\Page_Name' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-page-name.php',
         'Automattic\\Woocommerce_Analytics\\Pixel_Builder' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-pixel-builder.php',
         'Automattic\\Woocommerce_Analytics\\Proxy_Speed_Module' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-proxy-speed-module.php',
         'Automattic\\Woocommerce_Analytics\\Universal' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/woocommerce-analytics/src/class-universal.php',

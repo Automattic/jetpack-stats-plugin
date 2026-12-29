@@ -26,4 +26,8 @@ return array(
 		'version' => '4.1.4.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-licensing/actions.php'
 	),
+	'22a64d4d104753c8c46bdef1a1ec4c4a' => array(
+		'version' => '0.20.0.0',
+		'path'    => $baseDir . '/jetpack_vendor/automattic/woocommerce-analytics/src/actions.php'
+	),
 );

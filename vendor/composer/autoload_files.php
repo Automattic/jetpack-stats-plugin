@@ -11,4 +11,5 @@ return array(
     '8dadc7d1fad607338155477657d4d3eb' => $baseDir . '/jetpack_vendor/automattic/jetpack-announcements/actions.php',
     'ca361fc6e355bd746da7c3488077d38a' => $vendorDir . '/automattic/tracks-shared-utils/php/src/functions.php',
     '483ab369492aebf2550e8341e3d031c8' => $baseDir . '/jetpack_vendor/automattic/jetpack-licensing/actions.php',
+    '22a64d4d104753c8c46bdef1a1ec4c4a' => $baseDir . '/jetpack_vendor/automattic/woocommerce-analytics/src/actions.php',
 );
