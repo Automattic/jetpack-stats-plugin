@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show a funnel-shaped loading state in the store conversion rate widgets, so they no longer change shape when the data arrives.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
+- Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
 
 ## [2.1.0] - 2026-12-18
 ### Changed
